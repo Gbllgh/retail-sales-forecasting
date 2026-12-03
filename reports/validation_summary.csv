@@ -1,0 +1,3 @@
+model,mean,std
+Baseline (14-day mean),0.4847,0.0305
+LightGBM,0.3986,0.0189
